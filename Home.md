@@ -5,6 +5,7 @@ This wiki will help you make source code mods, and soft-coded mods for Sinco and
 ## General preparations
 In order to mod this game at all you need some things first:
 1. Haxe 4.3.6 (version used by the lead developer: Sinco)
+    > If there are later versions I would recommend installing them, might have to update some code, but latest features are always cool beans
 2. An IDE*, preferably Visual Studio Code
     > *Integrated Development Environment
 3. Basic knowledge of programming in haxe (I feel like this one is obvious but it's whatever)
