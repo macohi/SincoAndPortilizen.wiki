@@ -1,7 +1,6 @@
-# Global.hx
 This is a class file filled to the brim with a shitload of variables and functions
 
-## Variables
+# Variables
 - `GENERATED_BY` - This is used by the Crash handler and is just a string used as like a watermark
 - `VERSION` - The version text without any extra stuff
 - `VERSION_FULL` - The full version text with the "-debug" and the end, "-playtester", etc.
@@ -10,7 +9,7 @@ This is a class file filled to the brim with a shitload of variables and functio
 - `SAVE_SLOT` - This is just what the save slot is called
 - `SAVE_SLOT_PREFIX` - Prefix to the save slot name
 
-## Functions
+# Functions
 - `pass` - Dummy function mainly used for switch statements when a value doesn't have a code implementation
 - `change_saveslot` - This changes up the save slot suffix and saves the game with it, recommended if you want custom saves for your mod
 - `scaleSprite` - Automatically scales a sprite using `DEFAULT_IMAGE_SCALE_MULTIPLIER` while allowing for offsets from it
