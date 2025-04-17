@@ -11,4 +11,17 @@ This is a class file filled to the brim with a shitload of variables and functio
 - `SAVE_SLOT_PREFIX` - Prefix to the save slot name
 
 ## Functions
-TBA
+- `pass` - Dummy function mainly used for switch statements when a value doesn't have a code implementation
+- `change_saveslot` - This changes up the save slot suffix and saves the game with it, recommended if you want custom saves for your mod
+- `scaleSprite` - Automatically scales a sprite using `DEFAULT_IMAGE_SCALE_MULTIPLIER` while allowing for offsets from it
+- `playMenuMusic` - Plays the main music for menus (22) if its null, and if there is no music playing
+- `posInfoString` - Turns PosInfo data into a string readable for debugging purposes
+- `playMusic` - Executes a series of sonorous compositions using acoustic or digital devices.
+- `playSoundEffect` - Executes a series of short sonorous bursts of acoustic waves via digital devices.
+- `hitHurt` - Uses `playSoundEffect` to play random hitHurt SFX from hitHurt1 - hitHurt4
+- `beatLevel` - Controls save data for beating a level
+- `changeDiscordRPCPresence` - Changes the discord rpc presence details and state
+- `getCurrentState` - Returns a string value of the current state
+- `getLocalizedPhrase` - Returns a key value from `LocalizationManager.TEXT_CONTENT`
+- `callScriptFunction` - Calls script functions
+- `setScriptVariable` - Sets script variables
