@@ -1,4 +1,4 @@
-Allows for unlocking medals
+Helps with unlocking medals
 
 # Functions
 - `unlockMedal` - TBA
