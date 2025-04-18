@@ -34,5 +34,15 @@ Helps with saves
 
   `part` - TBA
 
+# sap.savedata.WebSave.hx
+
+This is purely to help avoids
+
+- Variables
+  
+  `LEVELS_COMPLETE` - This is to save the levels you have completed
+
+   `MEDALS` - This is to save the medals you have
+
 <!-- sap.savedata.SavedSettings.hx markdown file generated (mostly) by QuickMarkdown.py v25 -->
 <!-- Version Changes: v25: Added back the "- TBA" to the variable and function descriptions -->
