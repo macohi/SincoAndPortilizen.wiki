@@ -1,1 +1,1 @@
-**Sinco and Portilizen official modding wiki**
+**Sinco and Portilizen Official Modding Wiki**
