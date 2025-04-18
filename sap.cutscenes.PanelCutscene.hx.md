@@ -1,7 +1,6 @@
+Comic-style cutscenes, referred to as "Panel Cutscenes" but works much better to be referred to as "Comic Cutscenes"
+
 # Functions
-- `new` - TBA
-- `create` - TBA
-- `update` - TBA
 - `setPanel` - TBA
 - `finishedCutscene` - TBA
 - `panelEvents` - TBA
