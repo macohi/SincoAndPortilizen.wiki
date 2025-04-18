@@ -1,14 +1,5 @@
 This is a class file filled to the brim with a shitload of variables and functions
 
-# Variables
-- `GENERATED_BY` - This is used by the Crash handler and is just a string used as like a watermark
-- `VERSION` - The version text without any extra stuff
-- `VERSION_FULL` - The full version text with the "-debug" and the end, "-playtester", etc.
-- `DEBUG_BUILD` (Is this used? LMAO) - Tells if your in a debug build or not
-- `DEFAULT_IMAGE_SCALE_MULTIPLIER` - This is used to scale up pixel sprites
-- `SAVE_SLOT` - This is just what the save slot is called
-- `SAVE_SLOT_PREFIX` - Prefix to the save slot name
-
 # Functions
 - `pass` - Dummy function mainly used for switch statements when a value doesn't have a code implementation
 - `change_saveslot` - This changes up the save slot suffix and saves the game with it, recommended if you want custom saves for your mod
@@ -24,3 +15,22 @@ This is a class file filled to the brim with a shitload of variables and functio
 - `getLocalizedPhrase` - Returns a key value from `LocalizationManager.TEXT_CONTENT`
 - `callScriptFunction` - Calls script functions
 - `setScriptVariable` - Sets script variables
+- `switchState` - Switches a state with the ability for things to happen in-between
+- `anyKeysPressed` - Checks if any key in an array of keys is pressed
+- `keyPressed` - Checks if a key is pressed
+- `anyKeysJustReleased` - Checks if any key in an array of keys was just released
+- `keyJustReleased` - Checks if a key was just released
+- `anyKeysJustPressed` - Checks if any key in an array of keys was just pressed
+- `keyJustPressed` -  Checks if a key was just pressed
+
+# Variables
+- `DEFAULT_IMAGE_SCALE_MULTIPLIER` - This is used to scale up pixel sprites
+- `SAVE_SLOT` - This is just what the save slot is called
+- `SAVE_SLOT_PREFIX` - Prefix to the save slot name
+- `GENERATED_BY` - This is used by the Crash handler and is just a string used as like a watermark
+- `VERSION` - The version text without any extra stuff
+- `VERSION_FULL` - The full version text with the "-debug" and the end, "-playtester", etc.
+- `DEBUG_BUILD` - Tells if your in a debug build or not
+
+<!-- Global.hx markdown file generated (mostly) by QuickMarkdown.py v25 -->      
+<!-- Version Changes: v25: Added back the "- TBA" to the variable and function descriptions -->
