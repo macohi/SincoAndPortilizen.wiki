@@ -1,3 +1,5 @@
+Helps with language management
+
 # Functions
 - `changeLanguage` - TBA
 - `returnLanguageTEXT_CONTENT` - TBA
