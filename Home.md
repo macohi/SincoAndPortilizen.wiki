@@ -6,25 +6,25 @@ This wiki will help you make source code mods, and soft-coded mods for Sinco and
 In order to mod this game at all you need some things first:
 1. Haxe 4.3.6 (version used by the lead developer: Sinco)
     > If there are later versions I would recommend installing them, might have to update some code, but latest features are always cool beans
-2. An IDE*, preferably Visual Studio Code
+2. Haxe flixel 6.0.0 (version used by the lead developer: Sinco)
+    > If there are later versions I would recommend installing them, might have to update some code, but latest features are always cool beans
+3. An IDE*, preferably Visual Studio Code
     > *Integrated Development Environment
-3. Basic knowledge of programming in haxe (I feel like this one is obvious but it's whatever)
-4. Sanity. You need, sanity. I promise you, especially with source code modding, you will need the ability to force your body not to blow your brains out at the stupid issues you will run into.
+4. Basic knowledge of programming in haxe (I feel like this one is obvious but it's whatever)
+5. Sanity. You need, sanity. I promise you, especially with source code modding, you will need the ability to force your body not to blow your brains out at the stupid issues you will run into.
     > Optional
-5. Insanity. The fact you want to learn any modding that isn't texture swaps mean you need ether a desire to complete throw out whatever sanity you have. Or the sheer autism needed to not care. 
+6. Insanity. The fact you want to learn any modding that isn't texture swaps mean you need ether a desire to complete throw out whatever sanity you have. Or the sheer autism needed to not care. 
     > Not optional in the slightest
 
 ## Source code modding
 ### Setup
-1. Download and setup haxe 4.3.6
-2. Download and setup flixel 6.0.0
-3. Run `haxelib --global install hmm` and then `haxelib --global run hmm setup` to install hmm.json
-4. Download the source code from the `main` or `main-indev` branch (`main` branch recommended for a functioning build).
-5. Unzip the source code wherever you please
-6. Run `hmm install`
-7. Run `haxelib run lime setup` to set up Lime
-8. If you are targeting for native, you may need to run `lime rebuild <PLATFORM>` and `lime rebuild <PLATFORM> -debug`
-9. `lime test <PLATFORM>` to build and launch the game for your platform (for example, `lime test windows`, `lime test hl -debug -watch` is recommended for rapid compiling and testing)
+1. Run `haxelib --global install hmm` and then `haxelib --global run hmm setup` to install hmm.json
+2. Download the source code from the `main` or `main-indev` branch (`main` branch recommended for a functioning build).
+3. Unzip the source code wherever you please
+4. Run `hmm install`
+5. Run `haxelib run lime setup` to set up Lime just in case
+6. If you are targeting for native, you may need to run `lime rebuild <PLATFORM>` and `lime rebuild <PLATFORM> -debug`
+7. `lime test <PLATFORM>` to build and launch the game for your platform (for example, `lime test windows`, `lime test hl -debug -watch` is recommended for rapid compiling and testing)
 
 ## Soft coded modding
 ### Setup
