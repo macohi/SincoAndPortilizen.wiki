@@ -1,17 +1,11 @@
-This is to prevent code duplication mostly. With the stuff about difficulties helping with the Worldmap
+This is QOL functions used for stages and things related to stages
 
 # Functions
-- `waitSec` - TBA
+- `waitSec` - Waits a second, updates timer text and timer, and yeah. Used in Stage 2, 4, and 5.
+- `cycleDifficulty` - This takes a difficulty and sets it to a different value depending on if `left` is true or false, used in the `Worldmap`
 
 # Variables
-- `EASY_DIFF` - TBA
-- `NORMAL_DIFF` - TBA
-- `HARD_DIFF` - TBA
-- `EXTREME_DIFF` - TBA
-- `DIFFICULTYS` - TBA
-- `DIFFICULTYS_ALL` - TBA
-- `DIFFICULTYS_EASY` - TBA
-- `DIFFICULTYS_HARD` - TBA
+- `difficultyCycle` - This is the difficulty map helping `cycleDifficulty` return the correct difficulty without an if else pyramid
 
-<!-- sap.stages.StageGlobals.hx markdown file generated (mostly) by QuickMarkdown.py v25 -->
-<!-- Version Changes: v25: Added back the "- TBA" to the variable and function descriptions -->
+<!-- sap.stages.StageGlobals.hx markdown file generated (mostly) by QuickMarkdown.py v37 -->
+<!-- Version Changes: v37 Updated "Folder markdown file" to include the actual folder path -->
