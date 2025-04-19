@@ -1,3 +1,3 @@
-Game version: `0.5.0a (INDEV)`
+Game version: `0.5a`
 
-Modding API version: `0.1.3`
+Modding API version: `0.1.4`
