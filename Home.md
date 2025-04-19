@@ -15,7 +15,37 @@ In order to mod this game at all you need some things first:
     > Not optional in the slightest
 
 ## Source code modding
-- TBA
+### Setup
+1. Download and setup haxe 4.3.6
+2. Download and setup flixel 6.0.0
+3. Run `haxelib --global install hmm` and then `haxelib --global run hmm setup` to install hmm.json
+4. Download the source code from the `main` or `main-indev` branch (`main` branch recommended for a functioning build).
+5. Unzip the source code wherever you please
+6. Run `hmm install`
+7. Run `haxelib run lime setup` to set up Lime
+8. If you are targeting for native, you may need to run `lime rebuild <PLATFORM>` and `lime rebuild <PLATFORM> -debug`
+9. `lime test <PLATFORM>` to build and launch the game for your platform (for example, `lime test windows`, `lime test hl -debug -watch` is recommended for rapid compiling and testing)
 
 ## Soft coded modding
-- TBA
+### Setup
+1. Download Sinco and Portilizen from [itch.io](https://sphis-sinco.itch.io/sinco-and-portilizen)
+2. Unzip your game zip wherever you please
+3. Go inside the folder created from unzipping the game
+4. Go inside the `mods` folder
+5. Make a new folder with your mod name (spaces not recommended)
+6. Make a `meta.json` file
+7. Edit the `meta.json` file to be something along the lines of:
+```json
+{
+        "name": "Mod name",
+
+        "credits": [
+                "Person making the mod"
+        ],
+
+        "version": "1.0.0",
+        "api_version": "0.1.4"
+}
+```
+8. Run the game and go to your mods menu
+9. Make sure your mod is enabled and that NO OTHER MODS ARE. Or you could, Idk, I just say it'd be easier without any other mods in the way
