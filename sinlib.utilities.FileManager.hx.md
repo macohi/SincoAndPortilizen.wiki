@@ -14,8 +14,8 @@ A file controlling paths
 - `getJSON` - Parses a JSON and gives it to you
 - `readDirectory` - [Reads a directory](https://www.youtube.com/watch?v=6eYg5rBGaO0)
 - `exists` - Checks if a path exists
-- `getPackerAtlas` - Returns a packer atlas
-- `getSparrowAtlas` - Returns a sparrow atlas
+- `getPackerAtlas` - [Returns a packer atlas](https://www.youtube.com/watch?v=6eYg5rBGaO0)
+- `getSparrowAtlas` - [Returns a sparrow atlas](https://www.youtube.com/watch?v=6eYg5rBGaO0)
 
 # Variables
 - `SOUND_EXT` - [The sounds extension](https://www.youtube.com/watch?v=6eYg5rBGaO0)
