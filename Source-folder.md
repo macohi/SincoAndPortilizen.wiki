@@ -33,6 +33,7 @@ The source folder, the main folder where the game haxe files go.
 - `VERSION` - The version text without any extra stuff
 - `VERSION_FULL` - The full version text with the "-debug" and the end, "-playtester", etc.
 - `DEBUG_BUILD` - Tells if your in a debug build or not
+- `previousState` - the previous state before a switch using `Global.switchState()`
 
 # InitState.hx
 
@@ -40,6 +41,18 @@ The source folder, the main folder where the game haxe files go.
 - `switchToState` - This switches to a state with a message right before switching
 - `ModsInit` - You can call this in scripts to re-initialize mods, wouldn't recommend though cause I'm pretty sure you could accidentally start an infinite loop if you are not careful.
 - `LanguageInit` - You can call this in scripts to re-initialize the language, unless a build flag is included forcing a specific language
+
+# Version.hx
+
+## Variables
+- `MajorVersion` - First digit(s) in the version
+- `MinorVersion` - Second digit(s) in the version
+- `PatchVersion` - Third digit(s) in the version
+- `HotfixVersion` - Fourth digit(s) in the version
+- `Suffix` - The text at the end of the version
+
+## Functions
+- `generateVersionString` - Generates a version string for use
 
 <!-- Folder markdown file generated (mostly) by QuickMarkdown.py v35 -->
 <!-- Version Changes: v34: Exclude files without functions or variables from folder mode output. v35: Added a line break between file headers. -->
